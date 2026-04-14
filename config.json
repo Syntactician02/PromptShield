@@ -1,0 +1,6 @@
+{
+    "block_threshold": 0.75,
+    "flag_threshold": 0.55,
+    "retrain_every_n_corrections": 50,
+    "retrain_every_n_prompts": 50
+}
